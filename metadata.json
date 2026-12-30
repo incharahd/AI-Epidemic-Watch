@@ -1,0 +1,6 @@
+{
+  "name": "AI-EPIDEMIC WATCH",
+  "description": "Global Epidemiological & Public Health Outbreak Monitor featuring Isolation Forest anomaly detection, Random Forest forecasting, interactive outbreak mapping, and downloadable Python/Streamlit GitHub source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
